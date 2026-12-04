@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 단어장 | SORI 소리</title>
+<meta name="description" content="내가 담은 표현">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="container">
+  <a class="logo" href="index.html">SORI <small>소리</small></a>
+  <nav class="nav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="words.html">표현 사전</a><a href="culture.html">문화 노트</a><a href="quiz.html">퀴즈</a><a href="mybook.html" class="is-active" aria-current="page">단어장</a></nav>
+</div></header>
+<main>
+<section class="page-head"><div class="container">
+  <p class="t-eyebrow">My book</p><h1 class="t-h1">내 단어장</h1>
+</div></section>
+<section><div class="container">
+  <div class="stats">
+    <div class="card"><p class="t-small">담은 표현</p><p class="t-h1" id="statSaved">0</p></div>
+    <div class="card"><p class="t-small">퀴즈 최고 점수</p><p class="t-h1" id="statBest">0 / 5</p></div>
+    <div class="card"><p class="t-small">가장 많은 가치</p><p class="t-h1" id="statValue">-</p></div>
+  </div>
+  <ul class="list" id="bookList"></ul>
+  <div class="empty" id="bookEmpty"><p class="t-h3">아직 담은 표현이 없어요</p><p class="t-body">표현 사전에서 ♡를 누르거나 퀴즈를 풀어 보세요.</p><a class="btn btn--primary" href="words.html" style="margin-top:16px">표현 사전 가기</a></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container">
+  <p><b>SORI 소리</b> — K-POP 속 소리로 배우는 한국어 · 한국 문화</p>
+  <p>노래 가사는 저작권 보호를 위해 싣지 않으며, 예시 대화는 모두 SORI가 직접 만든 문장입니다.</p>
+</div></footer>
+<nav class="tabbar" aria-label="하단 메뉴"><a href="index.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20a1 1 0 0 1-1 1h-4.5v-5.5h-5V21H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>홈</a><a href="words.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4zM9 8h6M9 12h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>표현 사전</a><a href="culture.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v2H4V7zM6 10v7M10 10v7M14 10v7M18 10v7M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>문화 노트</a><a href="quiz.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.5M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>퀴즈</a><a href="mybook.html" class="is-active" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>단어장</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
